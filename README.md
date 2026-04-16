@@ -2,9 +2,11 @@
 
 ## Portfolio Summary
 
-This repository is a PM-oriented portfolio case study built from a sanitized Discord community tooling project. It reframes the work as a game community engagement platform designed to improve retention in a live-service game environment.
+This project reframes a Discord-based community tool into a game community engagement system designed to improve player retention in live-service environments.
 
-The public version removes company-specific naming, private integrations, and live operational details. What remains is the product logic: how progression, trust, recognition, rewards, and event cadence can be combined into a retention system rather than a disconnected set of community features.
+It focuses on how progression, trust, recognition, rewards, and event cadence can be structured into cohesive retention loops rather than isolated community features.
+
+The public version removes all company-specific details and retains only the product logic and system design.
 
 ## Expected Impact (Hypothesis-Based)
 
